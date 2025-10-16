@@ -153,7 +153,7 @@ Bạn có thể tự do sao chép, chỉnh sửa và phân phối cho mục đí
 ## ✨ Tác giả
 
 - 👤 **Hoàng Trần Phong** – PTIT  
-- 📧 Email: `htp.b21dcvt339@stu.ptit.edu.vn`  
+- 📧 Email: `phonght.b21vt339@stu.ptit.edu.vn`  
 - 🌐 GitHub: [HTP8888](https://github.com/HTP8888)
 
 ---
